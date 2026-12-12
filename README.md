@@ -4,9 +4,7 @@ Plain-language notes on what an AI agent is, and what it takes to run one for re
 
 ## Watch the video
 
-[![Agentic AI System Design Crash Course on YouTube](https://img.youtube.com/vi/24NKyL60hg0/maxresdefault.jpg)](https://www.youtube.com/watch?v=24NKyL60hg0)
-
-▶️ **[Agentic AI System Design Crash Course](https://www.youtube.com/watch?v=24NKyL60hg0)** on YouTube
+https://www.youtube.com/watch?v=24NKyL60hg0
 
 ## What's inside
 
