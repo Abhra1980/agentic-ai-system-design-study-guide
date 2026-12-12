@@ -2,6 +2,12 @@
 
 Plain-language notes on what an AI agent is, and what it takes to run one for real users. They start from the very basics (what an LLM is, tokens, the context window) and build up to the six layers a production agent needs.
 
+## Watch the video
+
+[![Agentic AI System Design Crash Course on YouTube](https://img.youtube.com/vi/24NKyL60hg0/maxresdefault.jpg)](https://www.youtube.com/watch?v=24NKyL60hg0)
+
+▶️ **[Agentic AI System Design Crash Course](https://www.youtube.com/watch?v=24NKyL60hg0)** on YouTube
+
 ## What's inside
 
 | File | What it is | How to open it |
